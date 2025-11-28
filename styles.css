@@ -1,0 +1,64 @@
+body {
+    background-image: url("NASA.jpg");
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #ffffff;
+}
+
+.date-box {
+    margin-bottom: 15px;
+}
+
+input, button {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #66fcf1;
+    color: black;
+}
+
+.card {
+    background-color: #1f2833;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+img, iframe {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #45a29e;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+li:hover {
+    background-color: #66fcf1;
+    color: black;
+}
